@@ -1,0 +1,31 @@
+media:
+  input: media
+  output: media
+content:
+  - name: songs
+    label: Song entries
+    type: file
+    path: songs.json
+    format: json
+    fields:
+      - name: entries
+        label: Entries
+        type: object
+        list: true
+        fields:
+          - name: date
+            label: Date
+            type: date
+          - name: title
+            label: Song title
+            type: string
+            required: true
+          - name: artist
+            label: Artist (helps find the right song)
+            type: string
+          - name: note
+            label: Your note
+            type: text
+          - name: audio
+            label: Your own audio file (optional)
+            type: file
