@@ -5,6 +5,13 @@
       "title": "Juliet",
       "artist": "Cavetown",
       "note": "I hope someone looks at me and thinks \"Shit, she's so pretty.\""
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Glue Song",
+      "artist": "beabadoobee",
+      "note": "zzz",
+      "audio": "media/beabadoobee - Glue Song (Lyrics).mp3"
     }
   ]
 }
